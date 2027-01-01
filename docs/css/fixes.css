@@ -1,0 +1,12 @@
+.slider-wrapper { width: min(1100px, 92%); margin: 8vh auto 55px; position: relative; padding-bottom: 40px; }
+.card-list .card-item { height: auto; min-height: 430px; }
+.thanks { text-align: center; padding: 60px 20px; }
+@media (max-width: 900px) {
+  header { height: auto; }
+  header .header-container { margin: 0; flex-direction: column; height: auto; gap: 8px; }
+  header nav ul { gap: 14px; flex-wrap: wrap; justify-content: center; }
+  header nav ul li a { font-size: 15px; }
+  nav .nav-button { margin-left: 0; padding: 4px 12px; }
+  .temp { flex-direction: column; height: auto !important; }
+  section.products { flex-direction: column; }
+}
